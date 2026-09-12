@@ -1,0 +1,4 @@
+Site Code,Location,Zone,Reader Status,Read Rate,Uptime,Last Seen,Vendor
+ADRA03,Adra Junction,SER,Active,98.7,99.1,2026-06-23 10:48:48,BCIL
+BMY03,Bhilai Marshalling Yard,SECR,Active,97.5,98.8,2026-06-23 11:15:10,BCIL
+NDLS01,New Delhi,NR,Warning,82.4,91.2,2026-06-23 09:01:18,QIPL

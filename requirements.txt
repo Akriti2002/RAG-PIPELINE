@@ -1,0 +1,10 @@
+chromadb
+sentence-transformers
+pdfplumber
+pandas
+openpyxl
+python-docx
+PyYAML
+ollama
+python-dotenv
+streamlit

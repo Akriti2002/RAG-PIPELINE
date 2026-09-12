@@ -1,0 +1,15 @@
+{
+  "generated_on": "2026-07-08",
+  "parsed_path": "C:\\Users\\shiva\\Downloads\\rfid\\RFID CHATBOT\\00_data\\processed\\parsed_blocks.jsonl",
+  "chunks_path": "C:\\Users\\shiva\\Downloads\\rfid\\RFID CHATBOT\\00_data\\processed\\chunks.jsonl",
+  "max_text_chars": 3500,
+  "overlap_chars": 0,
+  "total_chunks": 20,
+  "chunks_by_file": {
+    "fixed_reader_dashboard_sample.pdf": 4,
+    "operational_notes_sample.txt": 4,
+    "reader_health_sample.csv": 3,
+    "rfid_operational_reports_sample.xlsx": 9
+  },
+  "warnings": {}
+}

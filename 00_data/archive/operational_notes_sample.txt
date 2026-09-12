@@ -1,0 +1,7 @@
+RFID Operational Notes
+
+ADRA03 reader site is active in SER zone and should be checked when read rate falls below 95 percent.
+
+For wagon tag exceptions, BOXN-23456 is treated as tagged while BCNA-88210 needs follow-up confirmation.
+
+Port read packets from FL05 should include EPC, antenna, RSSI, event type, and line number before answer generation.

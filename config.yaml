@@ -1,0 +1,45 @@
+paths:
+  incoming_dir: 00_data/incoming
+  processed_dir: 00_data/processed
+  archive_dir: 00_data/archive
+  chunks_path: 00_data/processed/chunks.jsonl
+  chunk_report_path: 00_data/processed/document_chunk_report.json
+  parsed_blocks_path: 00_data/processed/parsed_blocks.jsonl
+  chroma_path: 04_vectorstore/chroma_db
+  glossary_path: 04_vectorstore/glossary.json
+
+supported_extensions:
+  - .pdf
+  - .csv
+  - .xlsx
+  - .xls
+  - .txt
+  - .md
+  - .docx
+  - .json
+
+chunking:
+  max_text_chars: 3500
+  overlap_chars: 0
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  device: cpu
+  normalize_embeddings: true
+  batch_size: 64
+
+vectorstore:
+  collection_name: rfid_document_chunks
+  distance_metric: default_chromadb_hnsw
+  reset_on_pipeline_run: false
+
+retrieval:
+  top_k: 8
+  similarity_threshold: 0.5
+  max_text_chars_for_generation: 3500
+
+generation:
+  backend: ollama
+  ollama_model: qwen2.5:7b
+  ollama_host: http://localhost:11434
+  temperature: 0.1
